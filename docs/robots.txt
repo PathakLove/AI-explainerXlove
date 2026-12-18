@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://PathakLove.github.io/AI-explainerXlove/sitemap.xml
